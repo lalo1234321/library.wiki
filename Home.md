@@ -75,7 +75,6 @@ e.
 
 6.- El usuario puede o no valorar el contenido de un libro
 
-
 7.- Un administrador puede registrar varios libros
 
 8.- Un administrador puede eliminar varios libros
